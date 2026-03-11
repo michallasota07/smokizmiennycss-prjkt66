@@ -1,0 +1,54 @@
+* {
+  text-align: center;
+  font-family: Georgia;
+}
+header,
+footer {
+  background-color: tomato;
+  color: mistyrose;
+  padding: 10px;
+}
+nav {
+  width: 20%;
+  display: flex;
+  flex-direction: column;
+}
+#jeden,
+#dwa,
+#trzy {
+  background-color: #ffaea5;
+  height: 170px;
+  font-size: 200%;
+}
+#jeden {
+  background-color: mistyrose;
+}
+main {
+  background-color: mistyrose;
+  width: 80%;
+  height: 510px;
+  overflow: auto;
+}
+#duza2,
+#duza3 {
+  display: none;
+}
+table {
+  margin: auto;
+  width: 60%;
+  border: dashed 1px indigo;
+}
+select,
+button {
+  padding: 20px;
+}
+dt {
+  font-style: italic;
+  font-weight: bolder;
+}
+dt:hover {
+  font-size: 180%;
+}
+#flex {
+  display: flex;
+}

@@ -1,0 +1,98 @@
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Smoki</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header><h2>Poznaj smoki!</h2></header>
+    <section id="flex">
+      <nav>
+        <section id="jeden" onclick="styl1()"><h2>Baza</h2></section>
+        <section id="dwa" onclick="styl2()"><h2>Opisy</h2></section>
+        <section id="trzy" onclick="styl3()"><h2>Galeria</h2></section>
+      </nav>
+      <main>
+        <section id="duza1">
+          <h3>Baza smoków</h3>
+          <select>
+            <option>Smok czerwony</option>
+            <option>Smok zielony</option>
+            <option>Smok niebieski</option>
+          </select>
+          <button>Szukaj</button>
+          <table>
+            <thead>
+              <th>Nazwa</th>
+              <th>Długość</th>
+              <th>Szerokość</th>
+            </thead>
+          </table>
+        </section>
+        <section id="duza2">
+          <h3>Opisy smoków</h3>
+          <dt>Smok czerwony</dt>
+          <dl>
+            Pochodzi z Chin. Ma 1000 lat. Żywi się mniejszymi zwierzętami.
+            Posiada łuski cenne na rynkach wschodnich do wyrabiania lekarstw.
+            Jest dziki i groźny.
+          </dl>
+          <dt>Smok zielony</dt>
+          <dl>
+            Pochodzi z Bułgarii. Ma 10000 lat. Żywi się mniejszymi zwierzętami,
+            ale tylko w kolorze zielonym. Jest kosmaty. Z sierści zgubionej
+            przez niego, tka się najdroższe materiały.
+          </dl>
+          <dt>Smok niebieski</dt>
+          <dl>
+            Pochodzi z Francji. Ma 100 lat. Żywi się owocami morza. Jest
+            natchnieniem dla najlepszych malarzy. Często im pozuje. Smok ten
+            jest przyjacielem ludzi i czasami im pomaga. Jest jednak próżny i
+            nie lubi się przepracowywać.
+          </dl>
+        </section>
+        <section id="duza3">
+          <h3>Galeria</h3>
+          <img src="smok1.JPG" alt="Smok czerwony" />
+          <img src="smok2.JPG" alt="Smok wielki" />
+          <img src="smok3.JPG" alt="Skrzydlasty łaciaty" />
+        </section>
+      </main>
+    </section>
+    <footer><p>Wykonał: Siara Siarzewski</p></footer>
+    <script>
+      function styl1() {
+        document.getElementById("duza1").style.backgroundColor = "mistyrose";
+        document.getElementById("jeden").style.backgroundColor = "mistyrose";
+        document.getElementById("duza2").style.backgroundColor = "mistyrose";
+        document.getElementById("dwa").style.backgroundColor = "#ffaea5";
+        document.getElementById("trzy").style.backgroundColor = "#ffaea5";
+        document.getElementById("duza3").style.backgroundColor = "mistyrose";
+        document.getElementById("duza1").style.display = "block";
+        document.getElementById("duza2").style.display = "none";
+        document.getElementById("duza3").style.display = "none";
+      }
+      function styl2() {
+        document.getElementById("duza2").style.backgroundColor = "mistyrose";
+        document.getElementById("dwa").style.backgroundColor = "mistyrose";
+        document.getElementById("duza1").style.backgroundColor = "mistyrose";
+        document.getElementById("jeden").style.backgroundColor = "#ffaea5";
+        document.getElementById("trzy").style.backgroundColor = "#ffaea5";
+        document.getElementById("duza1").style.display = "none";
+        document.getElementById("duza2").style.display = "block";
+        document.getElementById("duza3").style.display = "none";
+      }
+      function styl3() {
+        document.getElementById("duza2").style.backgroundColor = "mistyrose";
+        document.getElementById("dwa").style.backgroundColor = "#ffaea5";
+        document.getElementById("duza1").style.backgroundColor = "mistyrose";
+        document.getElementById("jeden").style.backgroundColor = "#ffaea5";
+        document.getElementById("trzy").style.backgroundColor = "mistyrose";
+        document.getElementById("duza1").style.display = "none";
+        document.getElementById("duza2").style.display = "none";
+        document.getElementById("duza3").style.display = "block";
+      }
+    </script>
+  </body>
+</html>
